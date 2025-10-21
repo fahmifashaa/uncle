@@ -1,4 +1,4 @@
-# 🧹 Mac System Cleaner
+# 🧹 UNCLE - Ultimate Mac System Cleaner
 
 A comprehensive Python-based system cleaner for macOS that intelligently detects and removes cache files, junk files, and helps identify large directories consuming disk space. Features animated loading indicators and interactive file selection for safe cleanup operations.
 
